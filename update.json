@@ -1,8 +1,8 @@
 {
-  "version": "0.0.1",
-  "bundleUrl": "https://github.com/IRidexI/deep-mesa-updates/releases/download/v0.0.1/bundle-v0.0.1.zip",
+  "version": "5.1.4",
+  "bundleUrl": "https://github.com/IRidexI/deep-mesa-updates/releases/download/v5.1.4/bundle-v5.1.4.zip",
   "checksum": "7a3c4b40cfb614c1b071264aae0d4f2a92180e30dba37b398dc5600d8a1af192",
   "minNativeVersion": "1.0",
   "apkUrl": "",
-  "notes": "Обновление DEEP MESA PROTOCOL v0.0.1"
+  "notes": "Обновление DEEP MESA PROTOCOL v5.1.4"
 }
